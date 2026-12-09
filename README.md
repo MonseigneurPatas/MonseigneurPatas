@@ -18,7 +18,7 @@ Currently pursuing the **eJPT (Junior Penetration Tester)** certification, on a 
 
 | Project | What it shows |
 |---|---|
-| **[Phishing Campaign Simulation](github.com/MonseigneurPatas/Spoofing-y-phising-con-mailserver-)** | End-to-end lab built from scratch — Postfix/Dovecot/BIND9 mail stack + SET credential harvesting, with detection & defense analysis |
+| **[Phishing Campaign Simulation](https://github.com/MonseigneurPatas/Spoofing-y-phising-con-mailserver-)** | End-to-end lab built from scratch — Postfix/Dovecot/BIND9 mail stack + SET credential harvesting, with detection & defense analysis |
 | **[Ice — Icecast RCE & Windows Privesc](https://github.com/MonseigneurPatas/thm-ice-icecast-rce-privesc)** | Buffer-overflow RCE (CVE-2004-1561) + UAC bypass to SYSTEM, with remediation |
 | **[Web Recon (eJPT)](github.com/MonseigneurPatas/ejpt-web-recon-wordpress)** | WordPress reconnaissance & enumeration — Nmap NSE, gobuster fuzzing, site mirroring |
 
