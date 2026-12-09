@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Juan David 👋
 
-<!--
-**MonseigneurPatas/MonseigneurPatas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineer** (Universidad de La Sabana) focused on **offensive security**: web & API penetration testing, vulnerability analysis, and purple-team work — building infrastructure and then attacking it to find where it breaks.
 
-Here are some ideas to get you started:
+Currently pursuing the **eJPT (Junior Penetration Tester)** certification, on a roadmap toward **PNPT** and **OSCP**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔎 What I work with
+
+**Offensive:** Burp Suite · sqlmap · Metasploit · Nmap · Kali Linux · OWASP Top 10 / API Security Top 10
+**Infrastructure & dev:** Python · FastAPI · PostgreSQL · Docker · Linux · Git · CI/CD
+**Networking:** Firewall (IPFire) · LAN/WAN/DMZ segmentation · DNS · DHCP · TCP/IP
+
+---
+
+### 📂 Write-ups & projects
+
+| Project | What it shows |
+|---|---|
+| **[Phishing Campaign Simulation](https://github.com/MonseigneurPatas)** | End-to-end lab built from scratch — Postfix/Dovecot/BIND9 mail stack + SET credential harvesting, with detection & defense analysis |
+| **[Ice — Icecast RCE & Windows Privesc](https://github.com/MonseigneurPatas/thm-ice-icecast-rce-privesc)** | Buffer-overflow RCE (CVE-2004-1561) + UAC bypass to SYSTEM, with remediation |
+| **[Web Recon (eJPT)](https://github.com/MonseigneurPatas)** | WordPress reconnaissance & enumeration — Nmap NSE, gobuster fuzzing, site mirroring |
+
+> Each write-up documents the full chain: recon → exploitation → privilege escalation → remediation.
+
+---
+
+### 📫 Reach me
+
+- 📧 juandav456@outlook.es
+- 💼 [LinkedIn](https://www.linkedin.com/in/juan-david-martinez-lopez-180238217)
+- 📍 Bogotá, Colombia
+
+---
+
+*Ingeniero en Informática · Seguridad ofensiva · Aprendiendo en cada máquina.*
