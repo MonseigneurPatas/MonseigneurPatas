@@ -21,6 +21,7 @@ Currently pursuing the **eJPT (Junior Penetration Tester)** certification, on a 
 | **[Phishing Campaign Simulation](https://github.com/MonseigneurPatas/Spoofing-y-phising-con-mailserver-)** | End-to-end lab built from scratch — Postfix/Dovecot/BIND9 mail stack + SET credential harvesting, with detection & defense analysis |
 | **[Ice — Icecast RCE & Windows Privesc](https://github.com/MonseigneurPatas/thm-ice-icecast-rce-privesc)** | Buffer-overflow RCE (CVE-2004-1561) + UAC bypass to SYSTEM, with remediation |
 | **[Web Recon (eJPT)](https://github.com/MonseigneurPatas/ejpt-web-recon-wordpress)** | WordPress reconnaissance & enumeration — Nmap NSE, gobuster fuzzing, site mirroring |
+| **[Footprinting & Scanning CTF (eJPT)](https://github.com/MonseigneurPatas/ejpt-footprinting-scanning-ctf)** | Multi-service enumeration to recover 4 flags — Nmap NSE (`http-robots.txt`, `ftp-anon`), robots.txt discovery, anonymous FTP, and credential chaining into MySQL |
 
 > Each write-up documents the full chain: recon → exploitation → privilege escalation → remediation.
 
